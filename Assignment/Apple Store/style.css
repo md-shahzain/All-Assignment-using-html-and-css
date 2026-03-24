@@ -1,0 +1,409 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+/* Section 1 */
+
+.hero-section{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding: 0px 64px;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+   
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+.logo img{
+    width: 20px;
+    height: 50px;
+    display: flex;
+    justify-content: start;
+    margin: 10px 15px;
+    
+}
+
+/* section 2 */
+
+.main-section{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+background-image: url(./assets/asset\ 34.jpg);    
+background-size: cover;
+ height: 580px; 
+width: 1500px; 
+margin: 0px auto;
+padding-top:30px ;
+
+}
+
+
+.Apple-watch h2{
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.Learn-more{
+    border: none;
+    padding: 10px 15px ;
+    background-color: #0077e7 ;
+    color: white;
+    font-size: 18px;
+    border-radius: 35px;
+    cursor: pointer;
+   
+}
+
+.Buy{
+    color: #0077e7;
+    font-size: 18px;
+    border-radius: 35px;
+    border: 1px solid #0077e7;
+    padding: 10px 15px;
+     background: transparent;
+     cursor: pointer;
+}
+
+.buttons {
+    
+    display: flex;
+    gap: 20px;
+    margin: 8px auto;
+  }
+
+/* section 3 */
+
+.Container{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+  background-image: url(./assets/asset\ 1.jpg);  
+  background-size: cover;
+  height: 580px; 
+  width: 1500px; 
+  padding-top: 30px;
+    margin: 0px auto;
+    margin-bottom: 20px;
+}
+
+
+
+.iPad-Pro h1{
+    color: white;
+    font-size: 55px;
+    display: flex;
+    justify-content: center;
+    margin: 0px auto;
+}
+
+.iPad-Pro P{
+    color: white;
+    font-size: 25px;
+
+}
+
+
+.bottom-text {
+    margin-top: auto;
+  padding-bottom: 50px;
+  font-size: 20px;
+  background: linear-gradient(to right, #0af, #a0f, #f50);
+  background-clip: text;
+  color: transparent;
+  }
+  
+/* section 4 */
+
+.Container-1{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./assets/asset\ 32.jpg);
+    background-size: cover;
+    height: 580px;
+    width: 1500px;
+    margin: 0px auto;
+}
+
+
+.iPhone h1{
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    color: black;
+    margin: 0px auto;
+}
+
+.iPhone p{
+    color:black;
+    font-size: 30px;
+    margin-bottom: 5px;
+    
+}
+
+.Shope-iPhone{
+    color: #0077e7;
+    font-size: 18px;
+    border-radius: 35px;
+    border: 1px solid #0077e7;
+    padding: 10px 15px;
+     background: transparent;
+     cursor: pointer;
+}
+
+.Apple-Intelligence{
+     font-size: 20px;
+      background: linear-gradient(to right, #0af, #a0f, #f50);
+      background-clip: text;
+      color: transparent;
+      padding-top: 5px;
+
+}
+
+
+/* section 5 */
+.Container-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+
+}
+/* section left */
+
+  .promo-section.left {
+    background-image: url(./assets/asset\ 35.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: end ;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 25px ;
+    margin-right: 10px;
+    
+    
+  }
+
+ 
+
+  .promo-section.left h1{
+    font-size: 40px;
+    font-weight: 600; 
+    margin-bottom: 3px; 
+    
+  }
+
+  .promo-section.left p{
+    font-size: 20px;
+    margin-bottom: 10px; 
+  }
+
+  /* section right */
+
+  .promo-section.right {
+    background-image: url(./assets/hlo.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 30px ;
+    margin-left: 5px;
+  }
+
+.promo-section.right h1{
+    font-size: 40px;
+    font-weight: 600; 
+    margin-bottom: 3px; 
+    
+  }
+
+  .promo-section.right p{
+    font-size: 20px;
+    margin-bottom: 10px; 
+ text-align: center;
+  }
+  
+  .Bottom-text{
+    margin-top: auto;
+  padding-bottom: 5px;
+  font-size: 15px;
+  background: linear-gradient(to right, #0af, #a0f, #f50);
+  background-clip: text;
+  color: transparent;
+
+  }
+
+  /* section 5 */
+.Container-3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+/* section left */
+.section-left{
+    background-image: url(./assets/asset\ 38.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: start ;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 25px ;
+    margin-right: 10px;
+}
+
+.section-left p{
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.Learn-More{
+    background-color: #0077e7;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    border-radius: 35px;
+}
+
+/* section right */
+  
+.section-right{
+    background-image: url(./assets/asset\ 43.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: start ;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 30px ;
+    margin-left: 8px;
+
+}
+
+.section-right p{
+    font-size: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+.Get-your-estimate{
+    background-color: #0077e7;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    border-radius: 35px;
+}
+
+/* section 7 */
+
+.Container-4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+
+/* class left */
+.class-left{
+    background-image: url(./assets/asset\ 47.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: end ;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 25px ;
+    margin-right: 10px;
+}
+
+.class-left h1{
+    font-size: 40px;
+    font-weight: 600; 
+    margin-bottom: 1px; 
+}
+
+.class-left p{
+    font-size: 20px;
+    margin-bottom: 10px; 
+ text-align: center;
+}
+
+.Fine-your-deal{
+    background-color: #0077e7;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    border-radius: 35px;
+}
+
+/* class right */
+.class-right{
+    background-image: url(./assets/asset\ 45.jpg);
+    width: 750px;
+    height: 550px;
+    display: flex;
+    justify-content: start ;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 25px ;
+    margin-left: 10px;
+}
+
+.class-right img{
+ padding-top: 25px;
+}
+
+.class-right p{
+    font-size: 20px;
+    margin-bottom: 10px; 
+ text-align: center;
+}
+
+.Apply-now{
+    background-color: #0077e7;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    border-radius: 35px;
+}
